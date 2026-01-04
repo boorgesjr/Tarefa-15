@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cores Favoritas</title>
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Cores Favoritas</h1>
+    </header>
+
+    <main>
+        <p>
+            Adiciona uma nova cor ou altera uma existente e abre a consola para ver o resultado.
+        </p>
+
+       <!-- Aqui é criado o campo pra colocar a novacor-->
+        <input type="text" id="novaCor" placeholder="Nova cor">
+        <!-- Aqui cria o botão pra adicionar-->
+        <button onClick="adicionarCor()">Adicionar cor</button>
+
+        <br><br>
+
+        
+        <input type="number" id="indiceCor" placeholder="Índice da cor">
+        <input type="text" id="corAlterada" placeholder="Nova cor">
+        <button onClick="alterarCor()">Alterar cor</button>
+
+    </main>
+
+</body>
+</html>
